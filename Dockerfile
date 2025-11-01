@@ -36,7 +36,7 @@ EXPOSE 3000
 
 # Metadata
 LABEL maintainer="Cesar Alejandro Acarapi Calderon"
-LABEL org.opencontainers.image.source="https://github.com/tu-repo"
+LABEL org.opencontainers.image.source="https://github.com/CesarAcarapi1991/opcion1-node.git"
 LABEL org.opencontainers.image.description="Aplicación Node.js con Express optimizada para producción"
 
 # Healthcheck (opcional pero recomendado)
